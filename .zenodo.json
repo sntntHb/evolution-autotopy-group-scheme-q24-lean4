@@ -1,0 +1,33 @@
+{
+  "title": "Formal Resolution of Question 24 (arXiv:2610.22248): Autotopy Group Schemes of Perfect Evolution Algebras and Semidirect Product Structure",
+  "description": "<p>This work resolves Question 24 (<em>Autotopy group schemes</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), asking to describe the autotopy group scheme <strong>Atp</strong>(<em>A</em>) of a perfect evolution algebra by an Elduque–Labra-type exact sequence depending only on its graph, and to relate it to ternary automorphisms <strong>Taut</strong>(<em>A</em>).</p><p>Over any commutative unital base ring <em>R</em> and any <em>n</em>-dimensional perfect evolution algebra <em>A</em> with invertible structure matrix <em>M</em> ∈ GLₙ(<em>R</em>), we prove a canonical group-scheme isomorphism <strong>Atp</strong>(<em>A</em>) ≅ <strong>Taut</strong>(<em>A</em>) via (<em>f</em>, <em>g</em>, <em>h</em>) ↦ (<em>h</em>, <em>f</em>, <em>g</em>), and a natural split exact sequence 1 → <strong>G</strong>ₘ^(2<em>n</em>) → <strong>Atp</strong>(<em>A</em>) → <em>S</em>ₙ → 1 yielding <strong>Atp</strong>(<em>A</em>) ≅ <strong>Taut</strong>(<em>A</em>) ≅ (<strong>G</strong>ₘ^<em>n</em> × <strong>G</strong>ₘ^<em>n</em>) ⋊ <em>S</em>ₙ ≅ <strong>G</strong>ₘ² ≀ <em>S</em>ₙ, depending only on the vertex count <em>n</em>. This corrects Martín González, Rabie, and Sánchez-Ortega (arXiv:2405.10241; <em>Afr. Mat.</em> 37, 2026): for every <em>n</em> ≥ 2 and ring <em>R</em> with a unit <em>u</em> ≠ 1, the torus <strong>G</strong>ₘ^(2<em>n</em>)(<em>R</em>) is non-central, so the product is strictly semidirect. We also establish compatibility with <strong>Aut</strong>(<em>A</em>) ↪ <strong>SAtp</strong>(<em>A</em>) ↪ <strong>Atp</strong>(<em>A</em>) (<strong>SAtp</strong>(<em>A</em>) ≅ <strong>G</strong>ₘ^<em>n</em> ⋊ <em>S</em>ₙ) and characterize ternary derivations over dual numbers in all characteristics.</p><p>The characteristic-free proof is formalized in <code>AutotopyGroupScheme.lean</code> (1,998 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only <code>[propext, Quot.sound]</code>, with a stdlib-only Python harness (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-autotopy-group-scheme-q24-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "autotopy group scheme",
+    "affine group schemes",
+    "ternary automorphisms",
+    "semidirect product",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2405.10241",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

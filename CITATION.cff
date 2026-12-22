@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Formal Resolution of Question 24 (arXiv:2610.22248): Autotopy Group Schemes of Perfect Evolution Algebras and Semidirect Product Structure"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/evolution-autotopy-group-scheme-q24-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542659"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542659"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542658"
+    description: "Zenodo concept DOI (all versions)"

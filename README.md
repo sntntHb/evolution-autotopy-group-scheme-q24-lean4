@@ -1,6 +1,6 @@
 # Resolution of Question 24 (Autotopy Group Schemes of Perfect Evolution Algebras) — FORM-20857
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542659.svg)](https://doi.org/10.5281/zenodo.25542659)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857%20(PR%20%235021)-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5021)
 
@@ -34,3 +34,9 @@ For every positive integer $`n`$, every commutative unital base ring $`R`$ (in p
 ```bash
 python verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542659](https://doi.org/10.5281/zenodo.25542659)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542658](https://doi.org/10.5281/zenodo.25542658)
+- **Zenodo Record:** https://zenodo.org/record/25542659
