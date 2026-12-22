@@ -2,7 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857%20(PR%20%235021)-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5021)
 
 This repository directory contains a complete, characteristic-free, machine-checked Lean 4 formalization resolving **Question 24 (`q:autotopy`)** from:
 
